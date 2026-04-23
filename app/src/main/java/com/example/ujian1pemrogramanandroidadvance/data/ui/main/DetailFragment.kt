@@ -7,7 +7,6 @@ import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import com.bumptech.glide.Glide
-import com.example.ujian1pemrogramanandroidadvance.R
 import com.example.ujian1pemrogramanandroidadvance.data.ui.insert.DetailViewModel
 import com.example.ujian1pemrogramanandroidadvance.databinding.FragmentDetailBinding
 
@@ -45,7 +44,7 @@ class DetailFragment : Fragment() {
 
                 Glide.with(requireContext())
                     .load(it.mediaCover)
-                    .into(binding.ivComic)
+                    .into(binding.ivEvent)
             }
         }
 
